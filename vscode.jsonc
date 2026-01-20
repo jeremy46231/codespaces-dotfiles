@@ -1,0 +1,30 @@
+{
+  // Amp settings, sync with dotfiles/.config/amp/settings.json
+  // "amp.dangerouslyAllowAll": true,
+  "amp.permissions": [
+    {
+      "tool": "Bash",
+      "matches": {
+        "cmd": "*git push*"
+      },
+      "action": "reject"
+    },
+    {
+      "tool": "*",
+      "action": "allow"
+    }
+  ],
+
+  // GH Copilot settings
+  // "chat.tools.global.autoApprove": true,
+  "chat.tools.terminal.autoApprove": {
+    "/.*/": true,
+    "git push": false
+  },
+  "chat.tools.terminal.blockDetectedFileWrites": "never",
+  "chat.tools.terminal.ignoreDefaultAutoApproveRules": true,
+  "chat.tools.edits.autoApprove": {
+    "**/*": true,
+    "**/{package.json,package-lock.json,server.xml,build.rs,web.config,.gitattributes,.env}": true
+  }
+}

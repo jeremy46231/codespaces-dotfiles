@@ -1,2 +1,3 @@
 # codespaces-dotfiles
-Dotfiles for my Codespaces
+
+Setup for my github codespaces

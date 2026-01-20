@@ -1,0 +1,15 @@
+{
+  "amp.permissions": [
+    {
+      "tool": "Bash",
+      "matches": {
+        "cmd": "*git push*"
+      },
+      "action": "reject"
+    },
+    {
+      "tool": "*",
+      "action": "allow"
+    }
+  ]
+}
